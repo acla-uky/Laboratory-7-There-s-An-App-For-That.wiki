@@ -17,7 +17,12 @@ https://github.com/user-attachments/assets/bc655118-a729-43c8-881e-c09cfd3979ea"
 
 <p align="center">
 
+[schematics and stuff go here]
+
 # Results
+
+[assembled circuits go here]
+
 
 # Discussion
 
