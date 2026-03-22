@@ -1,7 +1,7 @@
-# Lab 4 – The Brain: Microcontrollers
-By: Ada Lasley, Allison Lundy and Jasmyne Huynh
+# Lab 7 – There's an App for That
+By: Ada Lasley and Allison Lundy
+Submitted 
 
-Submitted 2/23/26
 # Introduction
 
 
