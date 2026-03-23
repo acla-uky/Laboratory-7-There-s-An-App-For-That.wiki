@@ -328,6 +328,8 @@ if (speedInput == "fast")
 Using this code, we were able to move on to developing the app. 
 
 [PUT IN IMAGES FOR BLOCK CODES...?]
+<img width="530" height="786" alt="Screenshot 2026-03-23 at 2 35 24 PM" src="https://github.com/user-attachments/assets/061acbc5-b1c4-416a-8236-1fe688d38eca" />
+
 
 After showing that the app works to control the car, we next tried to integrate a Bluetooth module to wirelessly control the circuit. First, we wired the module into the circuit. 
 
