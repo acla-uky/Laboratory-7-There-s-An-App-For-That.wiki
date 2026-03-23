@@ -7,14 +7,52 @@ Submitted:
 The purpose of this lab was to continue with the code and circuits created during Lab 6 in order to create an app interface that would control the car from an Android device. By powering the robot with a battery pack, incorporating a Bluetooth module that allows the robot to communicate with an app developed in App Inventor, and using block coding in the app inventor in a way that works with the uploaded Arduino IDE code, we were able to control the robot using an Android device with the app uploaded to it. While we were able to get an app that could control the car when the phone was connected via a cable to the RedBoard, we ran out of time before being able to properly implement the Bluetooth connection in the code. 
 
 # Methods/Tests
+The car was assembled by attaching wheels to the DC motors previously used in Lab 6. The motor and wheel assemblies were then mounted onto the back of the circuit boards well as a battery pack. The assembled robot was connected to a computer via USB, and serial communication was established using the Arduino IDE Serial Monitor. Commands were transmitted to the robot to verify directional movement, including forward, backward, left, and right motion. Motor performance was evaluated to determine the minimum input speed required to move the fully assembled robot.
+
+The MIT App Inventor 2 website was to enable remote control of the robot via serial communication. Within the Designer interface, a user interface was constructed consisting of a button to initialize communication, a label to display incoming data, and multiple control buttons to operate the robot in forward, backward, left, and right directions at a minimum of three different speeds. Our chosen way of setup for this description can be seen in the results section. 
+
+A Serial connectivity component and a Clock component were added to the application. In the Blocks environment, logic was implemented to establish communication upon pressing the initialization button and to periodically read incoming serial data. The communication structure followed the format shown in Figure 1 which was provided in the lab manual. 
 
 <p align="center">
-  <img width="380" height="400" alt="image" src= "
-https://github.com/user-attachments/assets/bc655118-a729-43c8-881e-c09cfd3979ea"
+<img width="542" height="470" alt="Screenshot 2026-03-23 at 2 16 52 PM" src="https://github.com/user-attachments/assets/262e5a75-9af2-4af5-ae1f-48fad15955cf" />
 <br>
   <em>
-  <br> Image 1. Initial circuit used to relay Arduino IDE code </em>
+  <br> Image 1. Format for blocking of first app </em>
 </p>
+
+
+Each control button was programmed to send specific text-based commands to the microcontroller using serial communication, replicating functionality previously achieved with the Arduino Serial Monitor. 
+The app was compiled into an .apk and installed on a mobile device (Dr. Jarro’s) via QR code, and the phone was manually connected to the robot using a cable. The robot was powered using the onboard battery pack, and functionality of the remote-control interface was tested.
+To enable wireless control, a Bluetooth module was integrated into the robot’s circuitry on a breadboard. The module was wired according to the configuration shown in Figure 2 as provided in the lab manual. 
+
+<p align="center">
+<img width="449" height="282" alt="Screenshot 2026-03-23 at 2 23 48 PM" src="https://github.com/user-attachments/assets/4885d791-5501-498b-8281-c53d1a0c6173" />
+<br>
+  <em>
+  <br> Image 2.Circuit to include bluetooth module </em>
+</p>
+
+The Arduino program was modified to support Bluetooth communication. Additional code was included in the lab manual and can be seen below. 
+
+
+
+
+
+
+
+
+
+The mobile application was duplicated and modified to support Bluetooth communication. An image for a template given in the lab manual can be seen below. 
+<p align="center">
+<img width="561" height="575" alt="Screenshot 2026-03-23 at 2 27 53 PM" src="https://github.com/user-attachments/assets/7ecdcddc-632f-428d-a307-72dc32563b7c" />
+<br>
+  <em>
+  <br> Image 3. block format for bluetooth app without cable connection </em>
+</p>
+
+While this step was tempted, it was as far as we got. No further steps were required for this lab, but the discussion section will mention success with this step. 
+
+
 
 <p align="center">
 
