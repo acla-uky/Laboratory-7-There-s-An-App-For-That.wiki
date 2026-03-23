@@ -629,7 +629,7 @@ However, we ran out of time before we were able to get the wireless controller w
 
 
 # Discussion
-The objective of this lab was to develop a mobile application capable of controlling a robot and to extend this functionality from wired serial communication to wireless Bluetooth communication. Overall, partial success was achieved. The robot was successfully assembled and verified to respond to directional commands through the Arduino Serial Monitor, and the mobile app developed using MIT App Inventor 2 was able to control the robot when connected by wire. 
+The objective of this lab was to develop a mobile application capable of controlling a robot and to extend this functionality from wired serial communication to wireless Bluetooth communication. Before anything was done with the app and its interface, we determined that the minimum speed needed to move the car with the battery pack connected was 100 (IDK UNITS ). Overall, partial success was achieved. The robot was successfully assembled and verified to respond to directional commands through the Arduino Serial Monitor, and the mobile app developed using MIT App Inventor 2 was able to control the robot when connected by wire.
 
 The successful wired control indicates that the logic used for transmitting commands was sound. The motor control functions responded appropriately to these inputs, and the inclusion of multiple speed settings allowed for more flexible operation. The function to stop the car when a surface was detected 10cm in front of it worked as intended.
 
