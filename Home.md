@@ -156,6 +156,13 @@ void parseData() {      // split the data into its parts
   <br> Image #. app interface</em>
 </p>
 
+
+<p align="center">
+<img width="315" height="327" alt="Screenshot 2026-03-23 at 7 38 34 PM" src="https://github.com/user-attachments/assets/623ea155-4878-411c-92a9-69b2ae2d9178" />
+<br>
+  <em>
+  <br> Image #. Bluetooth module circuit</em>
+</p>
 In order to eventually create an app interface, we had to first fix the broken code that we left Lab 6 with in order to ensure that the car could actually move. Before we began step one, we made sure that we would be able to successfully control the car through the serial monitor. Our functional code is shown below:
 
 ```c++
