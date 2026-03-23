@@ -9,7 +9,7 @@ The purpose of this lab was to continue with the code and circuits created durin
 # Methods/Tests
 The car was assembled by attaching wheels to the DC motors previously used in Lab 6. The motor and wheel assemblies were then mounted onto the back of the circuit boards well as a battery pack. The assembled robot was connected to a computer via USB, and serial communication was established using the Arduino IDE Serial Monitor. Commands were transmitted to the robot to verify directional movement, including forward, backward, left, and right motion. Motor performance was evaluated to determine the minimum input speed required to move the fully assembled robot.
 
-The MIT App Inventor 2 website was used to enable remote control of the robot via serial communication. Within the Designer interface, a user interface was constructed consisting of a button to initialize communication, a label to display incoming data, and multiple control buttons to operate the robot in forward, backward, left, and right directions at a minimum of three different speeds. Our chosen way of setup for this description can be seen in the results section. 
+The MIT App Inventor 2 website was to enable remote control of the robot via serial communication. Within the Designer interface, a user interface was constructed consisting of a button to initialize communication, a label to display incoming data, and multiple control buttons to operate the robot in forward, backward, left, and right directions at a minimum of three different speeds. Our chosen way of setup for this description can be seen in the results section. 
 
 A Serial connectivity component and a Clock component were added to the application. In the Blocks environment, logic was implemented to establish communication upon pressing the initialization button and to periodically read incoming serial data. The communication structure followed the format shown in Figure 1 which was provided in the lab manual. 
 
@@ -22,9 +22,8 @@ A Serial connectivity component and a Clock component were added to the applicat
 
 
 Each control button was programmed to send specific text-based commands to the microcontroller using serial communication, replicating functionality previously achieved with the Arduino Serial Monitor. 
-The app was compiled into an .apk and installed on a mobile device (Dr. Jarro’s) via QR code, and the phone was manually connected to the robot using a cable. The robot was powered using the onboard battery pack, and functionality of the remote-control interface was tested sucessfully.
-
-To enable wireless control, a Bluetooth module was integrated into the robot’s circuitry on the breadboard. The module was wired according to the configuration shown in Figure 2 as provided in the lab manual. 
+The app was compiled into an .apk and installed on a mobile device (Dr. Jarro’s) via QR code, and the phone was manually connected to the robot using a cable. The robot was powered using the onboard battery pack, and functionality of the remote-control interface was tested.
+To enable wireless control, a Bluetooth module was integrated into the robot’s circuitry on a breadboard. The module was wired according to the configuration shown in Figure 2 as provided in the lab manual. 
 
 <p align="center">
 <img width="449" height="282" alt="Screenshot 2026-03-23 at 2 23 48 PM" src="https://github.com/user-attachments/assets/4885d791-5501-498b-8281-c53d1a0c6173" />
@@ -33,7 +32,31 @@ To enable wireless control, a Bluetooth module was integrated into the robot’s
   <br> Image 2.Circuit to include bluetooth module </em>
 </p>
 
-The Arduino program was then modified to support Bluetooth communication. Dr. Jarro provided the following code snippets for the integration of Bluetooth into the code. 
+The Arduino program was modified to support Bluetooth communication. Additional code was included in the lab manual and can be seen below. 
+
+
+
+
+
+
+
+
+
+The mobile application was duplicated and modified to support Bluetooth communication. An image for a template given in the lab manual can be seen below. 
+<p align="center">
+<img width="561" height="575" alt="Screenshot 2026-03-23 at 2 27 53 PM" src="https://github.com/user-attachments/assets/7ecdcddc-632f-428d-a307-72dc32563b7c" />
+<br>
+  <em>
+  <br> Image 3. block format for bluetooth app without cable connection </em>
+</p>
+
+While this step was tempted, it was as far as we got. No further steps were required for this lab, but the discussion section will mention success with this step. 
+
+
+
+<p align="center">
+
+[schematics and stuff go here]
 
 ```c++
 //---------------------------------------------------------------------------
@@ -108,18 +131,30 @@ void parseData() {      // split the data into its parts
 }
 ```
 
-
-The mobile application was then duplicated and modified to support Bluetooth communication. An image for a template given in the lab manual can be seen below. 
-<p align="center">
-<img width="561" height="575" alt="Screenshot 2026-03-23 at 2 27 53 PM" src="https://github.com/user-attachments/assets/7ecdcddc-632f-428d-a307-72dc32563b7c" />
-<br>
-  <em>
-  <br> Image 3. block format for bluetooth app without cable connection </em>
-</p>
-
-While this step was attempted, it was as far as we got and we were unable to successfully test this final step, which will be discussed more in detail in the discussion section.
+^THIS IS DR JARRO'S CODE THAT WE ADDED, will probably need to cite this
 
 # Results
+<p align="center">
+<img width="299" height="522" alt="Screenshot 2026-03-23 at 7 18 13 PM" src="https://github.com/user-attachments/assets/077bb6a1-753b-43b5-999c-6044c425876d" />
+<br>
+  <em>
+  <br> Image #. block format for bluetooth app without cable connection *we actually used</em>
+</p>
+
+
+<p align="center">
+<img width="417" height="595" alt="Screenshot 2026-03-23 at 7 20 33 PM" src="https://github.com/user-attachments/assets/8b3f48b7-55ea-4cd2-8159-2d76219f7aff" />
+<br>
+  <em>
+  <br> Image #. block format for bluetooth app with cable connection *we actually used</em>
+</p>
+
+<p align="center">
+<img width="365" height="617" alt="Screenshot 2026-03-23 at 7 21 09 PM" src="https://github.com/user-attachments/assets/0c5e4943-0232-4b6f-8c1e-12769249c5e5" />
+<br>
+  <em>
+  <br> Image #. app interface</em>
+</p>
 
 In order to eventually create an app interface, we had to first fix the broken code that we left Lab 6 with in order to ensure that the car could actually move. Before we began step one, we made sure that we would be able to successfully control the car through the serial monitor. Our functional code is shown below:
 
@@ -311,11 +346,11 @@ if (speedInput == "fast")
       return newMotor;
 }
 ```
-Using this code, we were able to move on to developing the app. In order to line up with what we had established as the serial monitor commands in lab 6, we decided that our app would simply have buttons for the forwards, backwards, left, and right directions as well as fast, medium, slow, and stop directions, all of which corresponded to the established meaningful strings f, b, l, r, fast, med, slow, and stop from the serial monitor window. Here is our block coding from part 1 of the lab:
+Using this code, we were able to move on to developing the app. 
 
+[PUT IN IMAGES FOR BLOCK CODES...?]
 <img width="530" height="786" alt="Screenshot 2026-03-23 at 2 35 24 PM" src="https://github.com/user-attachments/assets/061acbc5-b1c4-416a-8236-1fe688d38eca" />
 
-In this code, we
 
 After showing that the app works to control the car, we next tried to integrate a Bluetooth module to wirelessly control the circuit. First, we wired the module into the circuit. 
 
@@ -594,7 +629,11 @@ However, we ran out of time before we were able to get the wireless controller w
 
 
 # Discussion
+The objective of this lab was to develop a mobile application capable of controlling a robot and to extend this functionality from wired serial communication to wireless Bluetooth communication. Overall, partial success was achieved. The robot was successfully assembled and verified to respond to directional commands through the Arduino Serial Monitor, and the mobile app developed using MIT App Inventor 2 was able to control the robot when connected by wire. 
 
+The successful wired control indicates that the logic used for transmitting commands was sound. The motor control functions responded appropriately to these inputs, and the inclusion of multiple speed settings allowed for more flexible operation. The function to stop the car when a surface was detected 10cm in front of it worked as intended.
+
+However, the transition to Bluetooth communication introduced challenges that prevented full completion of the lab. Although the  module was correctly wired and additional code was integrated to handle Bluetooth serial communication, the system did not successfully establish reliable wireless control. 
 
 
 # Conclusion
