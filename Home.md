@@ -118,7 +118,7 @@ The mobile application was then duplicated and modified to support Bluetooth com
 </p>
 <p align="center">
 
-While we began work on this step, we were unable to finish during lab time. This will be discussed more in the discussion section. 
+While we began work on this step, we were unable to finish during lab time. 
 
 # Results
 
