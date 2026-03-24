@@ -108,48 +108,20 @@ void parseData() {      // split the data into its parts
 }
 ```
 
-The mobile application was duplicated and modified to support Bluetooth communication. An image for a template given in the lab manual can be seen below. 
+The mobile application was then duplicated and modified to support Bluetooth communication. An image for a template given in the lab manual can be seen below.  
+
 <p align="center">
 <img width="561" height="575" alt="Screenshot 2026-03-23 at 2 27 53 PM" src="https://github.com/user-attachments/assets/7ecdcddc-632f-428d-a307-72dc32563b7c" />
 <br>
   <em>
   <br> Image 3. block format for bluetooth app without cable connection </em>
 </p>
-
+<p align="center">
 
 While we began work on this step, we were unable to finish during lab time. This will be discussed more in the discussion section. 
 
-
 # Results
-<p align="center">
-<img width="299" height="522" alt="Screenshot 2026-03-23 at 7 18 13 PM" src="https://github.com/user-attachments/assets/077bb6a1-753b-43b5-999c-6044c425876d" />
-<br>
-  <em>
-  <br> Image #. block format for bluetooth app without cable connection *we actually used</em>
-</p>
 
-
-<p align="center">
-<img width="417" height="595" alt="Screenshot 2026-03-23 at 7 20 33 PM" src="https://github.com/user-attachments/assets/8b3f48b7-55ea-4cd2-8159-2d76219f7aff" />
-<br>
-  <em>
-  <br> Image #. block format for bluetooth app with cable connection *we actually used</em>
-</p>
-
-<p align="center">
-<img width="365" height="617" alt="Screenshot 2026-03-23 at 7 21 09 PM" src="https://github.com/user-attachments/assets/0c5e4943-0232-4b6f-8c1e-12769249c5e5" />
-<br>
-  <em>
-  <br> Image #. app interface</em>
-</p>
-
-
-<p align="center">
-<img width="315" height="327" alt="Screenshot 2026-03-23 at 7 38 34 PM" src="https://github.com/user-attachments/assets/623ea155-4878-411c-92a9-69b2ae2d9178" />
-<br>
-  <em>
-  <br> Image #. Bluetooth module circuit</em>
-</p>
 In order to eventually create an app interface, we had to first fix the broken code that we left Lab 6 with in order to ensure that the car could actually move. Before we began step one, we made sure that we would be able to successfully control the car through the serial monitor. Our functional code is shown below:
 
 ```c++
@@ -340,17 +312,37 @@ if (speedInput == "fast")
       return newMotor;
 }
 ```
-Using this code, we were able to move on to developing the app. 
 
-[PUT IN IMAGES FOR BLOCK CODES...?]
-<img width="530" height="786" alt="Screenshot 2026-03-23 at 2 35 24 PM" src="https://github.com/user-attachments/assets/061acbc5-b1c4-416a-8236-1fe688d38eca" />
+Using this code, we were able to move on to developing the app. In order to line up with what we had established as the serial monitor commands in lab 6, we decided that our app would simply have buttons for the forwards, backwards, left, and right directions as well as fast, medium, slow, and stop directions, all of which corresponded to the established meaningful strings f, b, l, r, fast, med, slow, and stop that would usually be input via the serial monitor window. Here is our block coding from part 1 of the lab:
 
+<p align="center">
+<img width="417" height="595" alt="Screenshot 2026-03-23 at 7 20 33 PM" src="https://github.com/user-attachments/assets/8b3f48b7-55ea-4cd2-8159-2d76219f7aff" />
+<br>
+  <em>
+  <br> Image 4. block format for bluetooth app with cable connection *we actually used</em>
+</p>
 
-After showing that the app works to control the car, we next tried to integrate a Bluetooth module to wirelessly control the circuit. First, we wired the module into the circuit. 
+The user interface of the app looked like this:
 
-[PUT IN IMAGE OF BLUETOOTH THING IN CIRCUIT]
+<p align="center">
+<img width="365" height="617" alt="Screenshot 2026-03-23 at 7 21 09 PM" src="https://github.com/user-attachments/assets/0c5e4943-0232-4b6f-8c1e-12769249c5e5" />
+<br>
+  <em>
+  <br> Image 5. app interface</em>
+</p>
 
-Next, we integrated the code segments for the Bluetooth module into our code. After inserting the segments, our code looked like this:
+In the block coding, we set each button to correspond with global direction/speed being set to the string value that the code uploaded onto the Arduino would turn into motor values. When the user clicks the "send info" button, the set direction/speed are written, and the car will move accordingly.
+
+After showing that the app works to control the car in all directions and speeds, we next tried to integrate a Bluetooth module to wirelessly control the circuit. First, we wired the module into the circuit. 
+
+<p align="center">
+<img width="315" height="327" alt="Screenshot 2026-03-23 at 7 38 34 PM" src="https://github.com/user-attachments/assets/623ea155-4878-411c-92a9-69b2ae2d9178" />
+<br>
+  <em>
+  <br> Image 6. Bluetooth module circuit</em>
+</p>
+
+After adding the module to the circuit, we integrated the code segments for the Bluetooth module into our code. After inserting the segments, our code looked like this:
 
 ```c++
 
@@ -616,19 +608,22 @@ void parseData() {      // split the data into its parts
 ```
 Next, we began to integrate the Bluetooth module into our block coding.
 
-[INSERT FINAL BLOCK CODING]
+<p align="center">
+<img width="299" height="522" alt="Screenshot 2026-03-23 at 7 18 13 PM" src="https://github.com/user-attachments/assets/077bb6a1-753b-43b5-999c-6044c425876d" />
+<br>
+  <em>
+  <br> Image 7. The non-working block coding as it was when we left the lab. </em>
+</p>
 
-However, we ran out of time before we were able to get the wireless controller working. [INSERT MORE DETAILS HERE]
-
-
+However, we ran out of time before we were able to get the wireless controller working, and while the app could be successfully uploaded to the mobile device, pressing the buttons and attempting to send the directions to the car did not work.
 
 # Discussion
-The objective of this lab was to develop a mobile application capable of controlling a robot and to extend this functionality from wired serial communication to wireless Bluetooth communication. Before anything was done with the app and its interface, we determined that the minimum speed needed to move the car with the battery pack connected was 100 (IDK UNITS ). Overall, partial success was achieved. The robot was successfully assembled and verified to respond to directional commands through the Arduino Serial Monitor, and the mobile app developed using MIT App Inventor 2 was able to control the robot when connected by wire.
+The objective of this lab was to develop a mobile application capable of controlling a robot and to extend this functionality from wired communication to wireless Bluetooth communication. Before anything was done with the app and its interface, we determined that the minimum speed input needed to move the car with the battery pack connected was 100. Overall, partial success was achieved. The robot was successfully assembled and verified to respond to directional commands through the Arduino Serial Monitor, and the mobile app developed using MIT App Inventor 2 was able to control the robot when connected by wire.
 
 The successful wired control indicates that the logic used for transmitting commands was sound. The motor control functions responded appropriately to these inputs, and the inclusion of multiple speed settings allowed for more flexible operation. The function to stop the car when a surface was detected 10cm in front of it worked as intended.
 
-However, the transition to Bluetooth communication introduced challenges that prevented full completion of the lab. Although the  module was correctly wired and additional code was integrated to handle Bluetooth serial communication, the system did not successfully establish reliable wireless control. 
-
+However, the transition to Bluetooth communication introduced challenges that prevented full completion of the lab. Although the  module was correctly wired and additional code was integrated to handle Bluetooth serial communication, the system did not successfully establish reliable wireless control. Given some more time, we likely would have been able to iron out any issues with the code integration and the block coding.
 
 # Conclusion
 
+Despite not being able to complete the lab in time, it was very informative. While we were unable to successfully integrate the Bluetooth module for true wireless control, we were able to create a successful wired remote app and gained valuable experience in using block coding to communicate with an Arduino. 
