@@ -328,7 +328,7 @@ The user interface of the app looked like this:
 <img width="365" height="617" alt="Screenshot 2026-03-23 at 7 21 09 PM" src="https://github.com/user-attachments/assets/0c5e4943-0232-4b6f-8c1e-12769249c5e5" />
 <br>
   <em>
-  <br> Image 5. app interface</em>
+  <br> Image 5. App interface</em>
 </p>
 
 In the block coding, we set each button to correspond with global direction/speed being set to the string value that the code uploaded onto the Arduino would turn into motor values. When the user clicks the "send info" button, the set direction/speed are written, and the car will move accordingly.
@@ -626,4 +626,4 @@ However, the transition to Bluetooth communication introduced challenges that pr
 
 # Conclusion
 
-Despite not being able to complete the lab in time, it was very informative. While we were unable to successfully integrate the Bluetooth module for true wireless control, we were able to create a successful wired remote app and gained valuable experience in using block coding to communicate with an Arduino. 
+Despite not being able to complete the lab in time, it was very informative. While we were unable to successfully integrate the Bluetooth module for true wireless control, we were able to create a successful wired remote app and gained valuable experience in using block coding to communicate with an Arduino. The knowledge gained in this lab will be very useful for any future app integration that we may need to build in the future. 
